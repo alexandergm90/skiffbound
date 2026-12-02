@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Skiffbound",
+    "slug": "skiffbound",
+    "scheme": "skiffbound",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "web"
+    ],
+    "userInterfaceStyle": "light",
+    "icon": "./assets/brand/icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "games.charged.skiffbound",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "enableBackgroundPlayback": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/brand/icon.png",
+          "backgroundColor": "#ffebc8",
+          "resizeMode": "contain",
+          "imageWidth": 180
+        }
+      ]
+    ]
+  }
+}

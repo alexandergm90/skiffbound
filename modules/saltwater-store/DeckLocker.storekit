@@ -1,0 +1,84 @@
+{
+  "identifier": "2C4E6E9F-1AF5-4AB6-B75B-2CA17DF27CB4",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "821507941",
+      "localizations": [
+        {
+          "description": "Adds two permanent catch slots to the starter hold or upgraded cooler.",
+          "displayName": "Deck Locker",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "games.charged.skiffbound.decklocker",
+      "referenceName": "Deck Locker",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "821507942",
+      "localizations": [
+        {
+          "description": "Charts Kelp Reach: new waters, new fish and a new story chapter north of the harbor.",
+          "displayName": "Kelp Reach",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "games.charged.skiffbound.kelpreach",
+      "referenceName": "Kelp Reach map pack",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "821507943",
+      "localizations": [
+        {
+          "description": "A purse of 500 coins.",
+          "displayName": "Purse of Coins",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "games.charged.skiffbound.coins.small",
+      "referenceName": "Coins 500",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "821507944",
+      "localizations": [
+        {
+          "description": "A chest of 1,500 coins.",
+          "displayName": "Chest of Coins",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "games.charged.skiffbound.coins.medium",
+      "referenceName": "Coins 1500",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "5.99",
+      "familyShareable": false,
+      "internalID": "821507945",
+      "localizations": [
+        {
+          "description": "A strongbox of 4,000 coins.",
+          "displayName": "Strongbox of Coins",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "games.charged.skiffbound.coins.large",
+      "referenceName": "Coins 4000",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": { "major": 3, "minor": 0 }
+}

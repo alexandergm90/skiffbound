@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2000" height="472" viewBox="0 0 605 143" class="day" role="img" aria-labelledby="title">
+  <title id="title">Skiffbound</title>
+  <desc>Hand-cut italic transom lettering with a single terracotta wake. Switch the root class from day to night for the cream face.</desc>
+  <style>
+    .edge { fill: #ffebc8; stroke: #ffebc8; stroke-width: 2; stroke-linejoin: round }
+    .face { fill: #063f42 }
+    .night .edge { fill: #063f42; stroke: #063f42; stroke-width: 5 }
+    .night .face { fill: #ffebc8 }
+  </style>
+  <defs>
+    <path id="capital-S" d="M77 21 Q75 31 76 45 L70 45 C67 34 61 26 47 26 C35 26 27 32 27 41 C27 50 36 54 48 59 C67 66 76 73 76 87 C76 105 59 116 36 116 Q18 116 4 110 Q6 96 3 85 L10 85 C15 101 25 108 38 108 C50 108 58 102 58 94 C58 85 50 80 34 74 C16 67 8 59 8 46 C8 30 22 18 45 18 Q58 17 69 23 L74 20 Z"/>
+    <path id="k" d="M4 24 Q15 23 29 17 L32 18 L31 79 Q43 73 53 60 Q56 54 47 52 L47 48 L74 48 L74 52 Q66 53 60 60 L44 77 L61 99 Q67 108 75 106 L75 111 Q69 115 61 115 Q51 115 45 105 L31 84 L31 100 Q31 108 38 109 L38 113 L4 113 L4 109 Q12 108 12 100 L13 36 Q13 29 4 29 Z"/>
+    <path id="i" d="M8 49 Q20 48 32 43 L34 45 L33 99 Q33 107 41 106 L42 110 Q34 116 26 116 Q14 116 14 104 L15 63 Q15 56 7 56 Z M15 26 C15 20 20 15 26 15 C33 15 37 20 36 25 C35 32 30 36 24 36 C18 36 14 32 15 26 Z"/>
+    <path id="f" d="M3 48 L15 47 L15 42 C15 24 24 12 42 12 Q53 12 57 19 Q60 26 54 30 Q48 34 44 28 Q40 20 36 22 Q32 24 32 37 L32 47 L48 46 L47 54 L32 55 L32 98 C32 115 28 126 16 132 Q10 135 4 135 L4 131 C13 128 14 119 14 103 L15 55 L3 55 Z"/>
+    <path id="b" fill-rule="evenodd" d="M2 24 Q14 23 28 17 L30 18 L29 59 Q39 45 52 45 C66 45 73 56 72 73 C71 97 53 116 30 116 Q16 116 8 111 L10 36 Q10 29 2 29 Z M29 81 L28 105 Q31 109 36 108 C47 107 54 89 54 73 Q54 57 46 57 C38 57 30 69 29 81 Z"/>
+    <path id="o" fill-rule="evenodd" d="M39 44 C57 44 68 57 66 77 C64 99 49 115 29 115 C10 115 1 101 3 83 C5 60 20 44 39 44 Z M38 52 C27 52 21 71 21 88 C20 102 24 108 31 108 C42 108 48 89 48 71 Q49 52 38 52 Z"/>
+    <path id="u" d="M3 50 Q15 48 28 44 L30 46 L29 87 Q28 103 36 103 C44 103 52 89 52 77 L52 62 Q52 55 45 56 L45 51 Q58 48 69 44 L71 46 L70 99 Q70 107 78 105 L78 110 Q69 116 62 116 Q51 116 51 103 L51 98 Q40 116 26 116 C12 116 10 107 10 94 L11 64 Q11 57 3 57 Z"/>
+    <path id="n" d="M2 51 Q15 49 27 44 L30 45 L29 61 Q40 44 54 44 C67 44 71 54 70 69 L69 99 Q69 106 77 105 L77 110 Q69 116 61 116 Q50 116 50 103 L51 72 Q52 56 45 56 C37 56 29 70 29 83 L29 101 Q29 108 36 109 L36 113 L2 113 L2 109 Q10 108 10 101 L11 64 Q11 57 2 57 Z"/>
+    <path id="d" fill-rule="evenodd" d="M44 24 Q58 22 71 16 L73 18 L71 98 Q71 106 79 104 L80 109 Q73 115 64 115 Q53 115 53 103 L53 98 Q43 116 28 116 C13 116 6 103 8 86 C10 63 26 44 46 44 Q52 44 55 47 L55 36 Q55 29 44 29 Z M53 58 Q49 52 44 53 C33 54 26 73 26 88 Q26 103 34 103 C42 103 52 89 53 71 Z"/>
+    <g id="lettering" transform="translate(23 0) skewX(-12)">
+      <use xlink:href="#capital-S"/>
+      <use xlink:href="#k" x="78" transform="rotate(-1 107 112)"/>
+      <use xlink:href="#i" x="145"/>
+      <use xlink:href="#f" x="186" transform="rotate(1 210 115)"/>
+      <use xlink:href="#f" transform="translate(224 -3) scale(.90 1)"/>
+      <use xlink:href="#b" x="275"/>
+      <use xlink:href="#o" x="346" transform="rotate(1 378 85)"/>
+      <use xlink:href="#u" x="414"/>
+      <use xlink:href="#n" x="491"/>
+      <use xlink:href="#d" x="565"/>
+    </g>
+    <!-- Narrow dry-brush streaks reveal the underpaint. The mask keeps the outlines continuous. -->
+    <mask id="dry-brush" x="-5%" y="-5%" width="110%" height="110%">
+      <rect x="-5" y="-5" width="690" height="160" fill="white"/>
+      <g fill="none" stroke="black" stroke-width=".95" stroke-linecap="round" opacity=".40">
+        <path d="M28 40q2-8 7-12m29 37 5 3M14 94l2 5m17 11 8 1 M101 41l-1 7m7 46 3 4 M167 81l-2 8 M219 32l3-5m-16 68-1 4 M254 73l-2 10 M308 50l-2 7m27 33-2 5 M386 49l5 1m-26 37-1 7 M443 66l-1 5m33 26-2 8 M519 90l-2 9m46-37-1 6 M600 64l4-4m28 27-2 8"/>
+      </g>
+    </mask>
+  </defs>
+  <g transform="scale(.909 1)">
+    <use class="edge" xlink:href="#lettering"/>
+    <use class="face" mask="url(#dry-brush)" xlink:href="#lettering"/>
+    <path id="wake" fill="#aa4630" d="M285 129 C324 120 352 119 396 122 C426 124 456 125 483 121 C461 129 430 130 393 127 C358 124 328 124 304 128 L317 125 Q298 129 285 129 Z"/>
+  </g>
+</svg>
